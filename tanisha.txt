@@ -1,0 +1,752 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Tanisha Trading | Official Telegram Community</title>
+
+<meta name="description" content="Join Tanisha Trading on Telegram for trading-related updates, market information and community discussions.">
+
+<meta name="theme-color" content="#071a3d">
+
+<meta property="og:title" content="Tanisha Trading">
+<meta property="og:description" content="Join our Telegram Trading Community.">
+<meta property="og:type" content="website">
+
+<!-- META PIXEL CODE -->
+<!-- Replace YOUR_PIXEL_ID with your actual Meta Pixel ID -->
+
+<!--
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}
+(window,document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init','YOUR_PIXEL_ID');
+fbq('track','PageView');
+</script>
+-->
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #071a3d;
+    color: #ffffff;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+header {
+    padding: 20px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #35d5ff;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 26px;
+    border-radius: 50px;
+    background: linear-gradient(110deg,#1769ff,#168bff);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+    border: none;
+    cursor: pointer;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 25px #1769ff55;
+}
+
+.hero {
+    min-height: 600px;
+    display: grid;
+    grid-template-columns: 1.1fr 0.9fr;
+    align-items: center;
+    gap: 35px;
+    padding: 60px 0;
+}
+
+.tag {
+    display: inline-block;
+    padding: 8px 16px;
+    border: 1px solid #35d5ff;
+    border-radius: 30px;
+    color: #35d5ff;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: clamp(40px,6vw,68px);
+    line-height: 1.1;
+    margin: 25px 0;
+}
+
+.hero h1 span {
+    color: #35d5ff;
+}
+
+.hero p {
+    color: #b7c8e3;
+    font-size: 18px;
+    max-width: 600px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.secondary {
+    background: transparent;
+    border: 1px solid #55749f;
+}
+
+.telegram-circle {
+    width: 320px;
+    height: 320px;
+    margin: auto;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 120px;
+    background: radial-gradient(circle,#50dfff,#1769ff,#0a2a63);
+    box-shadow: 0 0 90px #1769ff66;
+    animation: floating 4s infinite ease-in-out;
+}
+
+@keyframes floating {
+    50% {
+        transform: translateY(-15px);
+    }
+}
+
+section {
+    padding: 75px 0;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    text-align: center;
+    color: #a9bad7;
+    max-width: 650px;
+    margin: 0 auto 40px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+
+.card {
+    padding: 30px;
+    border-radius: 20px;
+    background: linear-gradient(145deg,#173967,#0a2044);
+    border: 1px solid #ffffff15;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #35d5ff;
+}
+
+.card .icon {
+    font-size: 40px;
+}
+
+.card h3 {
+    margin: 15px 0;
+    font-size: 22px;
+}
+
+.card p {
+    color: #a9bad7;
+}
+
+.join-section {
+    text-align: center;
+    padding: 50px 25px;
+    border-radius: 25px;
+    background: linear-gradient(110deg,#1056d9,#087cae);
+}
+
+.join-section h2 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.join-section p {
+    margin-bottom: 25px;
+}
+
+.join-section .btn {
+    background: white;
+    color: #0750b9;
+}
+
+.faq {
+    max-width: 800px;
+    margin: auto;
+}
+
+details {
+    background: #102951;
+    border: 1px solid #ffffff20;
+    border-radius: 12px;
+    padding: 20px;
+    margin-bottom: 15px;
+}
+
+summary {
+    font-weight: bold;
+    cursor: pointer;
+}
+
+details p {
+    color: #a9bad7;
+    padding-top: 15px;
+}
+
+.disclaimer {
+    background: #102951;
+    padding: 25px;
+    border-radius: 15px;
+    color: #a9bad7;
+    font-size: 14px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    color: #91a8cc;
+}
+
+.reveal {
+    opacity: 0;
+    transform: translateY(25px);
+    transition: 0.7s;
+}
+
+.reveal.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* POPUP */
+
+.popup {
+    position: fixed;
+    inset: 0;
+    background: #000c;
+    display: none;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    z-index: 999;
+}
+
+.popup.active {
+    display: flex;
+}
+
+.popup-content {
+    width: 100%;
+    max-width: 450px;
+    background: linear-gradient(145deg,#12366c,#081c40);
+    border: 1px solid #35d5ff66;
+    padding: 40px 25px;
+    border-radius: 22px;
+    text-align: center;
+    position: relative;
+}
+
+.popup-content h2 {
+    margin: 15px 0;
+}
+
+.popup-content p {
+    color: #a9bad7;
+    margin-bottom: 20px;
+}
+
+.close-popup {
+    position: absolute;
+    top: 10px;
+    right: 18px;
+    font-size: 30px;
+    color: white;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+@media(max-width:800px) {
+
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero p {
+        margin: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .telegram-circle {
+        width: 240px;
+        height: 240px;
+        font-size: 90px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title {
+        font-size: 30px;
+    }
+
+    .join-section h2 {
+        font-size: 27px;
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    *,*::before,*::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+
+<header class="container">
+    <div class="logo">
+        TANISHA <span>TRADING</span>
+    </div>
+
+    <a class="btn join-link"
+       href="https://t.me/tanisha_garg_offici"
+       target="_blank" rel="noopener">
+       Join Telegram
+    </a>
+</header>
+
+
+<!-- HERO SECTION -->
+
+<main>
+
+<div class="container hero" id="home">
+
+    <div class="reveal">
+
+        <span class="tag">
+            OFFICIAL TELEGRAM TRADING COMMUNITY
+        </span>
+
+        <h1>
+            Explore the Markets
+            <span>With Better Information</span>
+        </h1>
+
+        <p>
+            Welcome to Tanisha Trading.
+            Join our Telegram community for trading-related
+            updates, market information and community discussions.
+        </p>
+
+        <div class="hero-buttons">
+
+            <a class="btn join-link"
+               href="https://t.me/tanisha_garg_offici"
+               target="_blank" rel="noopener">
+               ✈ Join Telegram Now
+            </a>
+
+            <a href="#about" class="btn secondary">
+                Learn More
+            </a>
+
+        </div>
+
+        <p style="font-size:13px;margin-top:20px;">
+            Connect with us directly on Telegram.
+        </p>
+
+    </div>
+
+    <div class="reveal">
+        <div class="telegram-circle">
+            ➤
+        </div>
+    </div>
+
+</div>
+
+
+<!-- ABOUT SECTION -->
+
+<section id="about">
+
+<div class="container">
+
+    <h2 class="section-title reveal">
+        Why Join Tanisha Trading?
+    </h2>
+
+    <p class="section-description reveal">
+        Stay connected with trading-related information
+        and market discussions through our Telegram community.
+    </p>
+
+    <div class="cards">
+
+        <div class="card reveal">
+            <div class="icon">📊</div>
+            <h3>Market Updates</h3>
+            <p>
+                Find trading-related updates and general
+                market information in one place.
+            </p>
+        </div>
+
+        <div class="card reveal">
+            <div class="icon">💬</div>
+            <h3>Trading Discussions</h3>
+            <p>
+                Stay connected with community discussions
+                about trading topics and market trends.
+            </p>
+        </div>
+
+        <div class="card reveal">
+            <div class="icon">📱</div>
+            <h3>Easy Telegram Access</h3>
+            <p>
+                Open our Telegram community with one click
+                and follow the instructions to join.
+            </p>
+        </div>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- JOIN SECTION -->
+
+<section>
+
+<div class="container">
+
+    <div class="join-section reveal">
+
+        <h2>
+            Join Tanisha Trading Today!
+        </h2>
+
+        <p>
+            Connect with our Telegram community
+            for trading-related updates and discussions.
+        </p>
+
+        <a class="btn join-link"
+           href="https://t.me/tanisha_garg_offici"
+           target="_blank" rel="noopener">
+           ✈ Join Our Telegram Group
+        </a>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- FAQ SECTION -->
+
+<section id="faq">
+
+<div class="container">
+
+    <h2 class="section-title reveal">
+        Frequently Asked Questions
+    </h2>
+
+    <p class="section-description reveal">
+        Everything you need to know before joining our community.
+    </p>
+
+    <div class="faq reveal">
+
+        <details>
+            <summary>
+                How can I join Tanisha Trading?
+            </summary>
+
+            <p>
+                Click any Join Telegram button on this page.
+                Telegram will open, where you can select
+                the Join Group option.
+            </p>
+        </details>
+
+        <details>
+            <summary>
+                Are trading profits guaranteed?
+            </summary>
+
+            <p>
+                No. Trading and investing involve financial risk.
+                Losses are possible, and no profit or return is guaranteed.
+            </p>
+        </details>
+
+        <details>
+            <summary>
+                Is this website providing financial advice?
+            </summary>
+
+            <p>
+                No. This website is intended to provide information
+                and access to our Telegram community.
+            </p>
+        </details>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- RISK DISCLAIMER -->
+
+<section>
+
+<div class="container">
+
+    <div class="disclaimer reveal">
+
+        <strong>Risk Disclaimer:</strong>
+
+        Trading and investing involve financial risk,
+        including the possible loss of some or all of your capital.
+
+        This website is intended only to provide information
+        and access to a Telegram community.
+
+        Nothing on this website should be considered
+        investment advice, a recommendation to buy or sell
+        financial instruments, or a promise of guaranteed returns.
+
+        Always conduct your own research before making
+        financial decisions. Consider consulting a
+        SEBI-registered investment adviser where appropriate.
+
+    </div>
+
+</div>
+
+</section>
+
+</main>
+
+
+<!-- FOOTER -->
+
+<footer>
+    © <span id="year"></span> Tanisha Trading.
+    All Rights Reserved.
+</footer>
+
+
+<!-- TELEGRAM POPUP -->
+
+<div class="popup" id="joinPopup">
+
+    <div class="popup-content">
+
+        <button class="close-popup"
+                id="closePopup"
+                aria-label="Close popup">
+            ×
+        </button>
+
+        <div style="font-size:55px;">
+            ✈️
+        </div>
+
+        <h2>
+            Welcome to Tanisha Trading!
+        </h2>
+
+        <p>
+            Join our Telegram community to stay connected
+            with trading-related updates and market discussions.
+        </p>
+
+        <a class="btn join-link"
+           href="https://t.me/tanisha_garg_offici"
+           target="_blank" rel="noopener">
+           Join Telegram Now
+        </a>
+
+        <p style="font-size:12px;margin-top:20px;">
+            Trading involves risk. Profits are not guaranteed.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- JAVASCRIPT -->
+
+<script>
+
+// Automatic popup after 2.5 seconds
+
+const popup = document.getElementById("joinPopup");
+
+function openPopup() {
+    if (!sessionStorage.getItem("popupClosed")) {
+        popup.classList.add("active");
+    }
+}
+
+function closePopup() {
+    popup.classList.remove("active");
+    sessionStorage.setItem("popupClosed", "true");
+}
+
+window.addEventListener("load", function() {
+    setTimeout(openPopup, 2500);
+});
+
+document.getElementById("closePopup")
+.addEventListener("click", closePopup);
+
+// Close popup by clicking outside
+
+popup.addEventListener("click", function(event) {
+    if (event.target === popup) {
+        closePopup();
+    }
+});
+
+// Close popup using Escape key
+
+document.addEventListener("keydown", function(event) {
+    if (event.key === "Escape") {
+        closePopup();
+    }
+});
+
+// Automatic copyright year
+
+document.getElementById("year").textContent =
+new Date().getFullYear();
+
+
+// META PIXEL TELEGRAM CLICK TRACKING
+
+document.querySelectorAll(".join-link").forEach(function(button) {
+
+    button.addEventListener("click", function() {
+
+        if (typeof window.fbq === "function") {
+            window.fbq("trackCustom", "TelegramJoinClick");
+        }
+
+    });
+
+});
+
+
+// SCROLL ANIMATIONS
+
+const observer = new IntersectionObserver(function(entries) {
+
+    entries.forEach(function(entry) {
+
+        if (entry.isIntersecting) {
+
+            entry.target.classList.add("show");
+
+            observer.unobserve(entry.target);
+
+        }
+
+    });
+
+}, {
+    threshold: 0.12
+});
+
+document.querySelectorAll(".reveal").forEach(function(element) {
+    observer.observe(element);
+});
+
+</script>
+
+</body>
+</html>
